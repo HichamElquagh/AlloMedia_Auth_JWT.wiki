@@ -1,4 +1,4 @@
-** Pour installer et exécuter ce projet, procédez comme suit :**
+## Pour installer et exécuter ce projet, procédez comme suit :
 
 ***
 - Clonez le référentiel sur votre machine locale à l'aide de la commande ` git clone https://github.com/HichamElquagh/AlloMedia_Auth_JWT/`
