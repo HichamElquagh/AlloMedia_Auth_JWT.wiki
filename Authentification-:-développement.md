@@ -14,5 +14,5 @@ Gestion des erreurs robuste pour fournir des messages d'erreur significatifs et 
 ### Variables d'environnement:
 Les variables d'environnement, accessibles via process.env en JavaScript (Node.js), permettent une configuration externe pour gérer des données sensibles lors du développement et du déploiement.
 
-Database:MongoDB: 
+### Database:MongoDB: 
 Utilisation d'une base de données NoSQL non relationnelle (MongoDB) pour stocker les informations sur les utilisateurs, y compris des champs tels que le nom, l'e-mail, le mot de passe, le numéro de téléphone et l'adresse, ville, ainsi que les rôles des utilisateurs.
