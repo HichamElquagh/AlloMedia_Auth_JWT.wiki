@@ -19,13 +19,13 @@
    `git clone https://github.com/HichamElquagh/AlloMedia_Auth_JWT.git`
 
 2. **Download Docker:**
-   sudo apt-get update
-   sudo apt-get install docker-ce docker-ce-cli containerd.io
+   `sudo apt-get update`
+   `sudo apt-get install docker-ce docker-ce-cli containerd.io`
 
 3. **Verify Installation:**
-   docker --version
+   `docker --version`
 
 4. **Build and Run the Docker Container:**
-   docker build -t alomedia-auth-jwt .
-   docker-composer up
+   `docker build -t alomedia-auth-jwt .`
+   `docker-composer up`
 
