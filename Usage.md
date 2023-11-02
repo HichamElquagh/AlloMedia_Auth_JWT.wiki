@@ -1,4 +1,4 @@
-# Pour installer et exécuter ce projet, procédez comme suit :
+** Pour installer et exécuter ce projet, procédez comme suit :**
 ***
 
 
